@@ -1,48 +1,48 @@
 {
-  "updated": "11/25 08:52",
+  "active": [
+    {
+      "max": 3,
+      "now": 2,
+      "title": "OTOZASHIKI 長編公開",
+      "url": "https://muse.ai/thread/d04bf526-3b8b-4e96-907b-4c2c43589e8f"
+    }
+  ],
   "decisions": [
     {
+      "sub": "11/25夕 日経-2.78%・キオクシア-14.18%・三菱重工-6.63%（防衛費削減報道）／買い検討シグナルなし、比率A・B・Cの選択待ち",
       "title": "株式の分散判断",
-      "sub": "NVDA決算通過済み／比率A・B・Cの選択",
       "url": "https://muse.ai/thread/f250b27c-ae86-498b-8090-d7716cd97e56"
     },
     {
-      "title": "KLabの売却判断",
       "sub": "出口条件に該当／最終判断待ち",
+      "title": "KLabの売却判断",
       "url": "https://muse.ai/thread/f250b27c-ae86-498b-8090-d7716cd97e56"
     },
     {
-      "title": "Anthropic 2株の記録確認",
       "sub": "取得単価・口座・監視追加の確認待ち",
+      "title": "Anthropic 2株の記録確認",
       "url": "https://muse.ai/thread/f250b27c-ae86-498b-8090-d7716cd97e56"
     },
     {
+      "sub": "漢字v3確定・Shorts 3本完成／公開日12/14（月）23:00案で返信待ち（今朝あらためて依頼済み）",
       "title": "『朝霧の湖』のサムネイル・公開日",
-      "sub": "漢字v3確定・Shorts 3本完成／公開日12/14（月）23:00案で返信待ち",
       "url": "https://muse.ai/thread/d04bf526-3b8b-4e96-907b-4c2c43589e8f"
     },
     {
-      "title": "『主よ人の望みの喜びよ』v7の試聴判断",
       "sub": "5〜6秒の上昇を確認済み・MASAの感想待ち",
+      "title": "『主よ人の望みの喜びよ』v7の試聴判断",
       "url": "https://muse.ai/thread/d04bf526-3b8b-4e96-907b-4c2c43589e8f"
     },
     {
+      "sub": "S1は11/24 23:00公開・関連動画あり確認済み／S2は今夜11/26 23:00公開・今朝確認を依頼済み、S3（11/28）も未確認",
       "title": "『雪明かり』Shorts 3本への関連動画セット",
-      "sub": "S1は11/24 23:00公開・関連動画あり確認済み／S2・S3は未確認、S2は11/26 23:00公開前に確認依頼中",
       "url": "https://muse.ai/thread/d04bf526-3b8b-4e96-907b-4c2c43589e8f"
     },
     {
+      "sub": "Codexがr56 PSDを引き継ぎ動くところまで到達／MASAはしばらくCodexで進めるためYOIは待機、動き・書き出しの確認はこれから",
       "title": "Live2D 剣士モデルの動き・書き出し確認",
-      "sub": "Codexがr56 PSDを引き継ぎ動くところまで到達／動き・書き出しの確認はこれから",
       "url": "https://muse.ai/thread/ac7276ef-5a21-4e93-ad2b-45ad2440c833"
     }
   ],
-  "active": [
-    {
-      "title": "OTOZASHIKI 長編公開",
-      "now": 2,
-      "max": 3,
-      "url": "https://muse.ai/thread/d04bf526-3b8b-4e96-907b-4c2c43589e8f"
-    }
-  ]
+  "updated": "11/26 08:52"
 }
